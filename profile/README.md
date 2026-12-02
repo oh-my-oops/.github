@@ -25,19 +25,19 @@
 
 | | Project | What it does | Stack |
 |:-:|---|---|---|
-| <img src="./assets/icons/vgo.png" width="40" alt=""> | **[vgo](https://github.com/oh-my-oops/vgo)** | Vietnamese input method (Telex + VNI) with smart English/Vietnamese detection — fcitx5 on Linux and a Gboard-style keyboard on Android | C++ · Kotlin |
-| <img src="./assets/icons/autosync.png" width="40" alt=""> | **[AutoSync](https://github.com/oh-my-oops/auto-sync)** 🆕 | Peer-to-peer clipboard sync and file sending between your own devices — macOS, Linux, Windows and Android, no cloud in between | Tauri · Rust |
-| <img src="./assets/icons/velox.png" width="40" alt=""> | **[Velox](https://github.com/oh-my-oops/Velox)** | Lightweight self-hosted media server for movies and TV — think Jellyfin, but faster and simpler | Go |
-| <img src="./assets/icons/shotr.png" width="40" alt=""> | **[shotr](https://github.com/oh-my-oops/shotr)** | Screenshot beautifier: capture, compose, annotate, redact, export — all on-device | Rust · egui |
-| <img src="./assets/icons/ppm-android.png" width="40" alt=""> | **[ppm-android](https://github.com/oh-my-oops/ppm-android)** | Native Android client for PPM — chat, terminal, files and git on phone and tablet | Kotlin · Compose |
+| <img src="./assets/icons/vgo.png" width="40" height="40" alt=""> | **[vgo](https://github.com/oh-my-oops/vgo)** | Vietnamese input method (Telex + VNI) with smart English/Vietnamese detection — fcitx5 on Linux and a Gboard-style keyboard on Android | C++ · Kotlin |
+| <img src="./assets/icons/autosync.png" width="40" height="40" alt=""> | **[AutoSync](https://github.com/oh-my-oops/auto-sync)** <sup>new</sup> | Peer-to-peer clipboard sync and file sending between your own devices — macOS, Linux, Windows and Android, no cloud in between | Tauri · Rust |
+| <img src="./assets/icons/velox.png" width="40" height="40" alt=""> | **[Velox](https://github.com/oh-my-oops/Velox)** | Lightweight self-hosted media server for movies and TV — think Jellyfin, but faster and simpler | Go |
+| <img src="./assets/icons/shotr.png" width="40" height="40" alt=""> | **[shotr](https://github.com/oh-my-oops/shotr)** | Screenshot beautifier: capture, compose, annotate, redact, export — all on-device | Rust · egui |
+| <img src="./assets/icons/ppm-android.png" width="40" height="40" alt=""> | **[ppm-android](https://github.com/oh-my-oops/ppm-android)** | Native Android client for PPM — chat, terminal, files and git on phone and tablet | Kotlin · Compose |
 
 ### 🤖 MCP servers — let your AI assistant run the homelab
 
 | | Project | Talks to |
 |:-:|---|---|
-| <img src="./assets/icons/cloudflare-mcp.png" width="40" alt=""> | **[cloudflare-mcp](https://github.com/oh-my-oops/cloudflare-mcp)** | Cloudflare — DNS records, SSL certificates, zones (MCP + CLI) |
-| <img src="./assets/icons/npm-mcp-server.png" width="40" alt=""> | **[npm-mcp-server](https://github.com/oh-my-oops/npm-mcp-server)** | Nginx Proxy Manager — proxy hosts, streams, certificates |
-| <img src="./assets/icons/uptime-kuma-mcp.png" width="40" alt=""> | **[uptime-kuma-mcp](https://github.com/oh-my-oops/uptime-kuma-mcp)** | Uptime Kuma — monitors, status pages, live events (MCP + CLI) |
+| <img src="./assets/icons/cloudflare-mcp.png" width="40" height="40" alt=""> | **[cloudflare-mcp](https://github.com/oh-my-oops/cloudflare-mcp)** | Cloudflare — DNS records, SSL certificates, zones (MCP + CLI) |
+| <img src="./assets/icons/npm-mcp-server.png" width="40" height="40" alt=""> | **[npm-mcp-server](https://github.com/oh-my-oops/npm-mcp-server)** | Nginx Proxy Manager — proxy hosts, streams, certificates |
+| <img src="./assets/icons/uptime-kuma-mcp.png" width="40" height="40" alt=""> | **[uptime-kuma-mcp](https://github.com/oh-my-oops/uptime-kuma-mcp)** | Uptime Kuma — monitors, status pages, live events (MCP + CLI) |
 
 ---
 
