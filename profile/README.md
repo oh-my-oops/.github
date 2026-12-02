@@ -29,6 +29,7 @@
 | <img src="./assets/icons/autosync.png" width="40" height="40" alt=""> | **[AutoSync](https://github.com/oh-my-oops/auto-sync)** <sup>new</sup> | Peer-to-peer clipboard sync and file sending between your own devices — macOS, Linux, Windows and Android, no cloud in between | Tauri · Rust |
 | <img src="./assets/icons/velox.png" width="40" height="40" alt=""> | **[Velox](https://github.com/oh-my-oops/Velox)** | Lightweight self-hosted media server for movies and TV — think Jellyfin, but faster and simpler | Go |
 | <img src="./assets/icons/shotr.png" width="40" height="40" alt=""> | **[shotr](https://github.com/oh-my-oops/shotr)** | Screenshot beautifier: capture, compose, annotate, redact, export — all on-device | Rust · egui |
+| <img src="./assets/icons/nxbackup.png" width="40" height="40" alt=""> | **[nxbackup](https://github.com/oh-my-oops/nxbackup)** <sup>new</sup> | Full-system Linux backup to your NAS — btrfs snapshots + restic, with a tray app | Rust · Tauri |
 | <img src="./assets/icons/ppm-android.png" width="40" height="40" alt=""> | **[ppm-android](https://github.com/oh-my-oops/ppm-android)** | Native Android client for PPM — chat, terminal, files and git on phone and tablet | Kotlin · Compose |
 
 ### 🤖 MCP servers — let your AI assistant run the homelab
@@ -48,7 +49,7 @@ Add our repo once — updates then come with the rest of your system.
 | Platform | How |
 |---|---|
 | Arch · Ubuntu · Debian · Fedora | Signed pacman / apt / dnf repo — instructions at **[pkg.ohmyoops.org](https://pkg.ohmyoops.org)** |
-| macOS | `brew tap oh-my-oops/tap && brew trust oh-my-oops/tap && brew install --cask autosync` (or `velox`) |
+| macOS | `brew tap oh-my-oops/tap && brew trust oh-my-oops/tap && brew install --cask autosync` (or `velox`, `shotr`) |
 | Android, Windows | APK / installer on each project's GitHub Releases; Android apps update themselves |
 
 ---
