@@ -31,6 +31,7 @@
 | <img src="./assets/icons/shotr.png" width="40" height="40" alt=""> | **[shotr](https://github.com/oh-my-oops/shotr)** | Screenshot beautifier: capture, compose, annotate, redact, export — all on-device | Rust · egui |
 | <img src="./assets/icons/nxbackup.png" width="40" height="40" alt=""> | **[nxbackup](https://github.com/oh-my-oops/nxbackup)** <sup>new</sup> | Full-system Linux backup to your NAS — btrfs snapshots + restic, with a tray app | Rust · Tauri |
 | <img src="./assets/icons/ppm-android.png" width="40" height="40" alt=""> | **[ppm-android](https://github.com/oh-my-oops/ppm-android)** | Native Android client for PPM — chat, terminal, files and git on phone and tablet | Kotlin · Compose |
+| <img src="./assets/icons/capybara.png" width="40" height="40" alt=""> | **[Capybara](https://github.com/oh-my-oops/capybara)** <sup>new</sup> | Debug React Native, Flutter and web apps from one place — logs, network, storage, state and why a web page is slow, live in a local UI | TypeScript · Electron |
 
 ### 🤖 MCP servers — let your AI assistant run the homelab
 
